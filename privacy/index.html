@@ -11,13 +11,13 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p><strong>Last updated: June 27, 2026</strong></p>
+  <p><strong>Last updated: December 17, 2026</strong></p>
   <p>Senior Budget ("we", "our", or "us") is committed to protecting your privacy. This policy explains what information we collect and how we use it.</p>
 
   <h2>Information We Collect</h2>
   <p>Senior Budget collects only the information you provide directly:</p>
   <ul>
-    <li>Email address (used for account sign-in and password recovery)</li>
+    <li>Email address (used for account sign-in, and to send you codes for confirming your email or resetting your password)</li>
     <li>Name and monthly income (entered in your profile)</li>
     <li>Transaction data you manually enter (amounts, categories, dates, notes)</li>
   </ul>
@@ -26,16 +26,17 @@
   <p>Your data is used solely to provide the app's budgeting features. We do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
 
   <h2>Data Storage</h2>
-  <p>Your data is stored securely using Supabase (PostgreSQL), hosted on servers in the United States. Data is encrypted in transit and at rest.</p>
+  <p>Your data is stored securely with Cloudflare, in a Cloudflare D1 database in North America. Data is encrypted in transit and at rest. Your password is stored only in scrambled (hashed) form, so we cannot read it.</p>
+  <p>Until December 2026, your data was stored with Supabase (PostgreSQL) in the United States. After the move to Cloudflare, that copy was kept for up to 30 days in case it was needed, then deleted.</p>
 
   <h2>Caregiver Access</h2>
   <p>If you choose to invite a caregiver, they will have access to your budget data as specified by the permissions you set. You can revoke caregiver access at any time from the Settings screen.</p>
 
   <h2>In-App Purchases</h2>
-  <p>Subscription and purchase transactions are processed by Apple. We do not store payment information.</p>
+  <p>Subscription and purchase transactions are processed by Apple. We use RevenueCat to check whether you have an active subscription. RevenueCat receives purchase details from Apple and an anonymous ID, but not your budget data. We do not store payment information.</p>
 
   <h2>Your Rights</h2>
-  <p>You may delete your account and all associated data at any time by contacting us at the email below.</p>
+  <p>You can delete your account and all associated data at any time in the app: open Settings and tap Delete Account. This happens right away and cannot be undone. If you cannot open the app, contact us at the email below and we will delete it for you.</p>
 
   <h2>Contact</h2>
   <p>For privacy questions, contact us at: <a href="mailto:therealchrislee@me.com">therealchrislee@me.com</a></p>
